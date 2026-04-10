@@ -128,8 +128,25 @@ git push -u origin main
 
 عند الطلب: **Username** = اسم مستخدم GitHub الصحيح، **Password** = **Personal Access Token** (ليس كلمة مرور الحساب). أنشئ الـ token من: GitHub → Settings → Developer settings → Personal access tokens.
 
+### 1bis) فرض حساب المالك في رابط `origin` (مفيد عند ظهور `denied to AUTRE_COMPTE`)
+
+يخزّن أحياناً النظام أو Cursor token حساب قديم لـ `github.com`. جعل اسم المستخدم داخل الـ URL يقلّل الخلط:
+
+```bash
+git remote set-url origin https://OWNER@github.com/OWNER/REPO.git
+```
+
+استبدل `OWNER` و`REPO` (مثال: نفس اسم المستخدم في المسار والمستودع). ثم:
+
+```bash
+git push -u origin main
+```
+
+وأدخل **Personal Access Token** لحساب **OWNER** عند الطلب (كلمة المرور في الطرفية).
+
 ### 2) إن استمرت المشكلة
 
+- في **Cursor / VS Code**: إعدادات البحث عن `git` أو `credential`، أو سجّل الخروج من أي امتداد GitHub يستخدم حساباً آخر.
 - احذف إدخال `github.com` من **مدير كلمات المرور** في النظام (مثل GNOME Keyring / Seahorse).
 - أو غيّر الـ remote لمستودع تحت حسابك الحالي:  
   `git remote set-url origin https://github.com/VOTRE_USER/VOTRE_REPO.git`
