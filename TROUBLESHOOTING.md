@@ -104,6 +104,46 @@ node -e "require('dotenv').config({path: require('path').join(__dirname,'.env')}
 
 ---
 
+## GitHub : `Permission denied` أو `403` — حساب خاطئ
+
+إذا ظهرت رسالة مثل:
+
+`Permission to USER/REPO denied to AUTRE_COMPTE`
+
+فـ Git يستخدم **اعتمادات حساب آخر** (مثلاً محفوظة في النظام). يجب الدفع بحساب **مالك المستودع** أو بـ **token** من ذلك الحساب.
+
+### 1) محاولة حذف اعتماد GitHub المحفوظ (Linux)
+
+من مجلد المشروع:
+
+```bash
+printf 'protocol=https\nhost=github.com\n\n' | git credential reject
+```
+
+ثم أعد المحاولة:
+
+```bash
+git push -u origin main
+```
+
+عند الطلب: **Username** = اسم مستخدم GitHub الصحيح، **Password** = **Personal Access Token** (ليس كلمة مرور الحساب). أنشئ الـ token من: GitHub → Settings → Developer settings → Personal access tokens.
+
+### 2) إن استمرت المشكلة
+
+- احذف إدخال `github.com` من **مدير كلمات المرور** في النظام (مثل GNOME Keyring / Seahorse).
+- أو غيّر الـ remote لمستودع تحت حسابك الحالي:  
+  `git remote set-url origin https://github.com/VOTRE_USER/VOTRE_REPO.git`
+
+### 3) رابط الـ remote الصحيح
+
+استخدم دائماً:
+
+`https://github.com/USER/REPO.git`
+
+ولا تنسخ مسارات الويب مثل `/upload/main`.
+
+---
+
 ## ملخص سريع
 
 | المشكلة | الحل |
@@ -113,3 +153,4 @@ node -e "require('dotenv').config({path: require('path').join(__dirname,'.env')}
 | مسافات أو علامات اقتباس زائدة | احذفها، استخدم الصيغة أعلاه |
 | تشغيل من مجلد آخر | استخدم `cd` للانتقال لمجلد المشروع أولاً |
 | نشر على سيرفر خارجي | أضف المتغيرات في لوحة الاستضافة |
+| GitHub 403 / denied لحساب آخر | `git credential reject` ثم push مع المستخدم + token الصحيحين |
