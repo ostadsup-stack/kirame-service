@@ -1,0 +1,6 @@
+-- Fichier historique : utilisez uniquement le schéma à jour :
+--   supabase/migrations/20260409120000_kirame_schema.sql
+-- Collez son contenu dans Supabase → SQL Editor → Run.
+--
+-- Côté serveur Node, préférez SUPABASE_SERVICE_ROLE_KEY (Settings → API → service_role)
+-- avec SUPABASE_URL. Ne jamais exposer service_role au navigateur.

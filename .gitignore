@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+credentials.json
+*.log
+whatsapp.db
+whatsapp-data.json
+supabase.env
+.DS_Store
+# Notes locales (IDs, prompts) — ne pas versionner
+api
+Untitled Document

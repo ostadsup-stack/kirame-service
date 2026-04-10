@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirame Service — Nettoyage industriel & Agroalimentaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <img src="images/logo.jpeg" alt="Kirame Service" class="logo-img" onerror="this.onerror=null; this.src='images/logo.svg';" />
+      </a>
+      <nav class="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#references">Références</a>
+        <a href="#contact">Contact</a>
+        <a href="#devis">Devis</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <img src="images/logo.jpeg" alt="Kirame Service" class="hero-logo" onerror="this.onerror=null; this.src='images/logo-light.svg';" />
+        <h1 class="hero-title">Kirame Service</h1>
+        <p class="hero-subtitle">Nettoyage industriel, désinfection et services pour l’agroalimentaire</p>
+        <p class="hero-address">Rdc 67, lot Al Ezdihar, Hay Al Houda, Berrechid, Maroc</p>
+        <a href="#contact" class="btn btn-primary">Nous contacter</a>
+      </div>
+    </section>
+
+    <section id="services" class="section section-services">
+      <div class="container">
+        <h2 class="section-title">Nos services</h2>
+        <ul class="services-grid">
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Nettoyage des locaux industriels et commerciaux" loading="lazy" />
+            <span class="service-card-title">Nettoyage des locaux industriels et commerciaux</span>
+          </li>
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1584036561566-2cf4c817a097?w=600&q=80" alt="Désinfection des installations de production" loading="lazy" />
+            <span class="service-card-title">Désinfection des installations de production</span>
+          </li>
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Nettoyage des zones de stockage" loading="lazy" />
+            <span class="service-card-title">Nettoyage des zones de stockage</span>
+          </li>
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Entretien des bureaux et espaces de travail" loading="lazy" />
+            <span class="service-card-title">Entretien des bureaux et espaces de travail</span>
+          </li>
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&q=80" alt="Gestion des déchets industriels et alimentaires" loading="lazy" />
+            <span class="service-card-title">Gestion des déchets industriels et alimentaires</span>
+          </li>
+          <li class="service-card">
+            <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=600&q=80" alt="Négoces : Distribution & Marketing de produits alimentaires" loading="lazy" />
+            <span class="service-card-title">Négoces : Distribution & Marketing de produits alimentaires</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="engagements" class="section section-engagements">
+      <div class="container">
+        <h2 class="section-title">Nos engagements</h2>
+        <div class="engagements-list">
+          <p>Respect des normes <strong>HACCP</strong> pour assurer la sécurité alimentaire.</p>
+          <p>Respect de l’environnement à travers l’utilisation de <strong>produits de nettoyage écologiques</strong>.</p>
+          <p><strong>Flexibilité et adaptabilité</strong> selon les besoins spécifiques de chaque client.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" class="section section-references">
+      <div class="container">
+        <h2 class="section-title">Références</h2>
+        <p class="references-intro">Kirame Service collabore avec plusieurs grandes entreprises du secteur agroalimentaire et industriel.</p>
+        <ul class="references-grid">
+          <li><strong>Ayoub Food</strong> — Agroalimentaire</li>
+          <li><strong>Agdz Food</strong> — Agroalimentaire</li>
+          <li><strong>Grande Mouline Florida</strong> — Meunerie et transformation des céréales</li>
+          <li><strong>Edita Food Industries Morocco</strong> — Production alimentaire</li>
+          <li><strong>Chawiya Poly Service</strong> — Services industriels divers</li>
+          <li><strong>Firdawsse B1</strong> — Services industriels</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-forms">
+      <div class="container">
+        <h2 class="section-title">Contactez-nous</h2>
+        <p class="form-intro">Remplissez le formulaire ci-dessous. Vos données sont enregistrées instantanément.</p>
+        <form id="form-contact" class="form form-contact">
+          <label>Nom <span class="required">*</span></label>
+          <input type="text" name="nom" required placeholder="Votre nom" />
+          <label>Email <span class="required">*</span></label>
+          <input type="email" name="email" required placeholder="votre@email.com" />
+          <label>Téléphone <span class="required">*</span></label>
+          <input type="tel" name="telephone" required placeholder="06 01 08 05 48" />
+          <label>Ville</label>
+          <input type="text" name="ville" placeholder="Ville" />
+          <fieldset class="fieldset-services">
+            <legend>Service(s) souhaité(s) <span class="required">*</span></legend>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Nettoyage locaux industriels et commerciaux" /> Nettoyage locaux industriels et commerciaux</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Désinfection installations de production" /> Désinfection installations de production</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Nettoyage zones de stockage" /> Nettoyage zones de stockage</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Entretien bureaux et espaces de travail" /> Entretien bureaux et espaces de travail</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Gestion déchets industriels et alimentaires" /> Gestion déchets industriels et alimentaires</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Négoces Distribution Marketing alimentaire" /> Négoces : Distribution & Marketing alimentaire</label>
+          </fieldset>
+          <label>Message / Notes</label>
+          <textarea name="message" rows="4" placeholder="Votre message ou remarques…"></textarea>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <div id="contact-status" class="form-status-wrap" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="devis" class="section section-forms section-devis">
+      <div class="container">
+        <h2 class="section-title">Demander un devis</h2>
+        <p class="form-intro">Décrivez votre besoin pour recevoir une proposition.</p>
+        <form id="form-devis" class="form form-devis">
+          <label>Nom <span class="required">*</span></label>
+          <input type="text" name="nom" required placeholder="Votre nom" />
+          <label>Email <span class="required">*</span></label>
+          <input type="email" name="email" required placeholder="votre@email.com" />
+          <label>Téléphone</label>
+          <input type="tel" name="telephone" placeholder="06 01 08 05 48" />
+          <fieldset class="fieldset-services">
+            <legend>Service(s) <span class="required">*</span></legend>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Nettoyage locaux industriels et commerciaux" /> Nettoyage locaux industriels et commerciaux</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Désinfection installations de production" /> Désinfection installations de production</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Nettoyage zones de stockage" /> Nettoyage zones de stockage</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Entretien bureaux et espaces de travail" /> Entretien bureaux et espaces de travail</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Gestion déchets industriels et alimentaires" /> Gestion déchets industriels et alimentaires</label>
+            <label class="checkbox-label"><input type="checkbox" name="services" value="Négoces Distribution Marketing alimentaire" /> Négoces : Distribution & Marketing alimentaire</label>
+          </fieldset>
+          <label>Marque</label>
+          <input type="text" name="marque" placeholder="Marque concernée (si applicable)" />
+          <label>Quantité</label>
+          <input type="text" name="quantite" placeholder="Quantité" />
+          <label>Date souhaitée</label>
+          <input type="date" name="date" />
+          <label>Description</label>
+          <textarea name="description" rows="4" placeholder="Décrivez votre besoin en détail…"></textarea>
+          <button type="submit" class="btn btn-primary">Demander le devis</button>
+          <div id="devis-status" class="form-status-wrap" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-footer">
+      <div class="container footer-inner">
+        <div class="footer-contact">
+          <p><strong>Kirame Service</strong></p>
+          <p>Rdc 67, lot Al Ezdihar, Hay Al Houda, Berrechid, Maroc</p>
+          <p>Tél. : 0701087373 — 0601080548</p>
+          <p>Email : fhmd.berrechid@gmail.com</p>
+          <p class="footer-whatsapp">
+            <a href="https://wa.me/212601080548?text=Bonjour%20Kirame%20Service%2C%20je%20vous%20contacte%20depuis%20votre%20site." target="_blank" rel="noopener">WhatsApp : 0601080548</a>
+          </p>
+        </div>
+        <div class="footer-map">
+          <a href="https://maps.app.goo.gl/d8XYT38T5eynUzNs7" target="_blank" rel="noopener">Voir sur Google Maps</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://wa.me/212601080548" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.facebook.com/p/Kiram-service-100064071005642/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/kirame-service/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/company/kirame-service/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/212601080548?text=Bonjour%20Kirame%20Service%2C%20je%20vous%20contacte%20depuis%20votre%20site." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactez-nous sur WhatsApp">
+    <svg class="whatsapp-float-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.865 9.865 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float-text">Contactez-nous</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
