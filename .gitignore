@@ -8,6 +8,7 @@ whatsapp.db
 whatsapp-data.json
 supabase.env
 .DS_Store
+.cursor/
 # Notes locales (IDs, prompts) — ne pas versionner
 api
 Untitled Document
